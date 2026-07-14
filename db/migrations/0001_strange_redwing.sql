@@ -1,0 +1,2 @@
+ALTER TABLE "consent_events" ENABLE ROW LEVEL SECURITY;--> statement-breakpoint
+ALTER TABLE "leads" ENABLE ROW LEVEL SECURITY;

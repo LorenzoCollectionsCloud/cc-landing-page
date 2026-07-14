@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/*
+ * Brand tokens extracted from the current collectionscloud.org WordPress theme.
+ * Primary sky blue #01A1FF, deep navy ink #0B1320, light surface #F3F6FA.
+ */
+@theme {
+  --color-brand-50: #f3f6fa;
+  --color-brand-100: #e3edf7;
+  --color-brand-200: #bcd9f2;
+  --color-brand-400: #35b4ff;
+  --color-brand-500: #01a1ff;
+  --color-brand-600: #008ae6;
+  --color-brand-700: #3768ad;
+  --color-brand-800: #1c3f60;
+  --color-brand-900: #131e56;
+  --color-ink: #0b1320;
+
+  --font-sans: var(--font-roboto), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* Keyboard users always get a visible focus ring in brand colour. */
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
