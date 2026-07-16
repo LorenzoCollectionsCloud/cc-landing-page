@@ -1,8 +1,9 @@
 import { config } from "dotenv";
 import { defineConfig } from "drizzle-kit";
 
-// drizzle-kit runs outside Next.js, so it doesn't get .env.local loaded for free.
-config({ path: ".env.local" });
+// drizzle-kit runs outside Next.js, so it doesn't get .env files loaded for free.
+// First match wins, mirroring Next.js precedence (.env.local over .env).
+config({ path: [".env.local", ".env"] });
 
 export default defineConfig({
   schema: "./db/schema.ts",
